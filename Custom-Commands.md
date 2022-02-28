@@ -18,4 +18,6 @@ _(INFO coming soon)_
 ### Command Functions
 _(INFO coming soon)_
 
+To learn more about custom command functions, take a look at [Custom Functions](https://github.com/TheCuriousNerd/Praxis-Bot/wiki/Custom-Functions)
+
 ***
