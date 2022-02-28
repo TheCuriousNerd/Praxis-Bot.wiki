@@ -1,0 +1,20 @@
+There are currently two ways commands can be made. They can either be defined by a file placed in the "`./commands/implemented`" folder prior to runtime or via the database. In addition, there are command functions that can be executed by the command. The bot will run the functions defined (In order from: inner to out) in the command response given to the 'token_processor.py'
+
+***
+# V2 Commands (File Defined)
+
+## How it works:
+_(INFO coming soon)_
+
+
+***
+
+# V3 Commands (Database Defined)
+
+## How it works:
+_(INFO coming soon)_
+
+### Command Functions
+_(INFO coming soon)_
+
+***
