@@ -4,7 +4,7 @@ Welcome to the Praxis-Bot wiki!
 ***
 
 # Setup & Startup
-* [Bot Setup Instructions](https://github.com/TheCuriousNerd/Praxis-Bot/wiki/Bot-Setup-Instructions)
+* [Bot Setup & Startup Instructions](https://github.com/TheCuriousNerd/Praxis-Bot/wiki/Bot-Setup-Instructions)
 
 
 ***
