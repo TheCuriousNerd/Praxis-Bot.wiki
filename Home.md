@@ -10,7 +10,7 @@ Welcome to the Praxis-Bot wiki!
 ***
 
 # Usage
-* [Bot Instructions]()
+* [Bot Usage Instructions]()
 * [Custom Commands]()
 * [Custom Functions]()
 * [Command Response Syntax]()
