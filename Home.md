@@ -11,9 +11,9 @@ Welcome to the Praxis-Bot wiki!
 
 # Usage
 * [Bot Usage Instructions](https://github.com/TheCuriousNerd/Praxis-Bot/wiki/Bot-Usage-Instructions)
+* [Command Response Syntax](https://github.com/TheCuriousNerd/Praxis-Bot/wiki/Command-Response-Syntax)
 * [Custom Commands](https://github.com/TheCuriousNerd/Praxis-Bot/wiki/Custom-Commands)
 * [Custom Functions](https://github.com/TheCuriousNerd/Praxis-Bot/wiki/Custom-Functions)
-* [Command Response Syntax](https://github.com/TheCuriousNerd/Praxis-Bot/wiki/Command-Response-Syntax)
 
 ***
 
