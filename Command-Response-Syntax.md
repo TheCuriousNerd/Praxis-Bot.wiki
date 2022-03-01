@@ -2,10 +2,10 @@ The command response syntax allows you to create responses that require the exec
 However, functions will only be executed if they are contained by parenthesis. You are able to nest parenthesis inside of each other to allow you to have functions that are used as inputs for other functions.
 
 **ie:** <br>
-Will **Not** Run:
+Will **Not** Run Properly:
 `#* is equal to $math (#*)`
 
-Will Run:
+Will Run Properly:
 `(#*) is equal to ($math (#*))`
 
 
