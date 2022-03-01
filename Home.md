@@ -18,4 +18,4 @@ Welcome to the Praxis-Bot wiki!
 ***
 
 # Misc Info
-* [Errors & Fixes]()
+* [Errors & Fixes](https://github.com/TheCuriousNerd/Praxis-Bot/wiki/Errors-&-Fixes)
