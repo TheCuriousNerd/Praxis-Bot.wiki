@@ -3,3 +3,18 @@ Command Functions are loaded similarly to commands however, they are mainly exec
 The folder that gets targeted to load the functions is "`./commands/implemented_functions/`"
 
 ***
+# Default Functions
+
+$user
+
+$math
+
+$user
+
+$range
+
+$datetime
+
+$fromWhatService
+
+***
